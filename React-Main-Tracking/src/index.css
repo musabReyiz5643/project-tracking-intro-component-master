@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@import "@fontsource/barlow/400.css";
+
+@import "@fontsource/barlow-condensed/400.css";
+@import "@fontsource/barlow-condensed/700.css";
+
+.Family-Barlow-Condensed-400 {
+  font-family: "Barlow Condensed";
+  font-weight: 400;
+}
+
+.Family-Barlow-Condensed-700 {
+  font-family: "Barlow Condensed";
+  font-weight: 700;
+}
+
+.Family-Barlow-400 {
+  font-family: "Barlow";
+  font-weight: 400;
+}
